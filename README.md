@@ -24,7 +24,7 @@ The model is planar and nonlinear, integrated at 500 Hz, with the outer control 
 
 ## Run it
 
-You need MATLAB. From this folder:
+You need MATLAB. From the `src` folder:
 
 ```matlab
 run_simulation       % runs the model and saves simulation_results.mat
@@ -36,10 +36,10 @@ animate_simulation   % plays the animation
 
 | File | What it does |
 |---|---|
-| `run_simulation.m` | Parameters, controllers and main loop |
-| `DronePendulum.m` | Dynamics while the pendulum swings |
-| `DronePendulum2.m` | Dynamics after it locks |
-| `plot_results.m`, `animate_simulation.m`, `save_animation.m` | Plots and video |
-| `Report.pdf`, `BTP_ppt.pdf` | Full write-up and slides |
+| `src/run_simulation.m` | Parameters, controllers and main loop |
+| `src/DronePendulum.m` | Dynamics while the pendulum swings |
+| `src/DronePendulum2.m` | Dynamics after it locks |
+| `src/plot_results.m`, `src/animate_simulation.m`, `src/save_animation.m` | Plots and video |
+| `docs/` | Full write-up and slides |
 
 The report also covers the hardware side: VICON motion capture, MAVROS and PX4, and a comparison of wired and wireless latency.
