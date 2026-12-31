@@ -1,4 +1,4 @@
-function animate_simulation
+function save_animation
     % Loads data from 'simulation_results.mat' and creates an animation
     % of the drone and pendulum, saving it to an MP4 video file.
     
@@ -58,7 +58,7 @@ function animate_simulation
     title_handle    = title(ax, 'Time: 0.00 s');
     
     % --- VIDEO WRITER SETUP ---
-    video_filename = 'drone_pendulum_animation.mp4';
+    video_filename = '../images/drone_pendulum_animation.mp4';
     v = VideoWriter(video_filename, 'MPEG-4');
     v.FrameRate = 20; % 20 fps matches the downsampling (500Hz / 25 = 20Hz)
     v.Quality = 95;   % High quality
